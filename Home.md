@@ -14,6 +14,21 @@ Firstly the motion capture rig's rotations are transfered onto the own target FK
 This optimization's target is the IK-rig onto which we previously transfered the motion capture data. Now we define an optimization function with weighted constraints. To minimize this function scipy.optimize.minimize is used. For now only the hand and feet can be optimized.
 The function used is the following:
 ![](https://github.com/Finklein/MocapTool/blob/main/img/formula_1.PNG)
+In the following the functions's different parts are explained.
+
+### To make the hands and feet snap to the motion capture positions is ensured as follows
+![](https://github.com/Finklein/MocapTool/blob/main/img/formula_2.PNG)
+* $\vec{\alpha} \in \mathbb{R}^{3}$ controls how much the hands and feet follow the motion capture input
+* $\vec{f}_{o,l}$ mocap data's left hand or foot 
+* $\vec{f}_{o,r}$ mocap data's right hand or foot 
+* $\vec{f}_{p,l}(\vec{x})$ own IK-Rig's left hand or foot 
+* $\vec{f}_{p,r}(\vec{x})$ own IK-Rig's right hand or foot 
+![](https://github.com/Finklein/MocapTool/blob/main/img/formula_2_example.PNG)
+
+### Keeping the same distance between hand and feet as present in the motion capture data
+![](https://github.com/Finklein/MocapTool/blob/main/img/formula_3.PNG)
+* $\beta \in \mathbb{R}$
+* 
 
 ## Limitations:
 
