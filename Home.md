@@ -48,11 +48,27 @@ In the following the functions's different parts are explained.
 
 ### Mocap data and own IK-Rig angle comparison 
 ![](https://github.com/Finklein/MocapTool/blob/main/img/formula_5.PNG)
-- $\zeta \in \mathbb{R}$ 
-- $`\vec{h}_{p,l}(\vec{x})`$ left IK foot or hand bone's head position
-- $`\vec{t}_{p,lp}(\vec{x})`$ left IK foot or hand bone former parent's tail position
-- $`\vec{h}_{p,r}(\vec{x})`$ right IK foot or hand bone's head position
-- $`\vec{t}_{p,rp}(\vec{x})`$ right IK foot or hand bone former parent's tail position
+- $\zeta \in \mathbb{R}$ decides how strongly the IK Rig's angles resemble the mocap data
+- $d$ function which calculates the angles between the mocap data's and IK-rig's two rotation vectors
+- $`\vec{r}_{o,l}`$ left mocap data foot or hand bone's rotations
+- $`\vec{r}_{p,l}(\vec{x})`$ left IK foot or hand bone's rotations
+- $`\vec{r}_{o,r}`$ right mocap data foot or hand bone's rotations
+- $`\vec{r}_{p,r}(\vec{x})`$ right IK foot or hand bone's rotations
+
+![](https://github.com/Finklein/MocapTool/blob/main/img/formula_5_1_example.PNG)
+![](https://github.com/Finklein/MocapTool/blob/main/img/formula_5_2_example.PNG)
+
+### Smoothing the result
+![](https://github.com/Finklein/MocapTool/blob/main/img/formula_6.PNG)
+- $`\vec{\theta} \in \mathbb{R^3}`$ and $`\vec{\theta} = max\alpha - \vec{\alpha}`$ ensures that the mocap data influence increases when the FK-data influence diminishes
+- $`\vec{f}_{i,l}`$ FK-rig's left hand or foot position
+- $`\vec{f}_{i,r}`$ FK-rig's right hand or foot position
+- $`\vec{f}_{p,l}(\vec{x})`$ IK-rig's left hand or foot position
+- $`\vec{f}_{p,r}(\vec{x})`$ IK-rig's right hand or foot position
+
+Decides how rigirious the mocap data is followed. Smoothes the whole optimization function and prevents sudden jumps in the animation from frame to frame. Also prevents the optimizer from varying too strongly if one or more axis are excempt from the calculation.
+
+INSERT VIDEOS HERE
 
 ## Limitations:
 
