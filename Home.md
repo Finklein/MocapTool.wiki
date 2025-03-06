@@ -58,6 +58,8 @@ In the following the functions's different parts are explained.
 ![](https://github.com/Finklein/MocapTool/blob/main/img/formula_5_1_example.PNG)
 ![](https://github.com/Finklein/MocapTool/blob/main/img/formula_5_2_example.PNG)
 
+[Video demonstrating the use of beta](https://youtu.be/elAt6WQb19s)
+
 ### Smoothing the result
 ![](https://github.com/Finklein/MocapTool/blob/main/img/formula_6.PNG)
 - $`\vec{\theta} \in \mathbb{R^3}`$ and $`\vec{\theta} = max\alpha - \vec{\alpha}`$ ensures that the mocap data influence increases when the FK-data influence diminishes
@@ -67,6 +69,15 @@ In the following the functions's different parts are explained.
 - $`\vec{f}_{p,r}(\vec{x})`$ IK-rig's right hand or foot position
 
 Decides how rigirious the mocap data is followed. Smoothes the whole optimization function and prevents sudden jumps in the animation from frame to frame. Also prevents the optimizer from varying too strongly if one or more axis are excempt from the calculation.
+
+[alpha usage example](https://youtu.be/IpBc7DQlOOo)
+[beta usage video](https://youtu.be/N9IohV0hOJM)
+[alpha with increasing zeta](https://youtu.be/JKNHVxT5ZcU)
+
+[FK-Retarget example dance](https://youtu.be/aykSxq4kPZ0)
+[IK-Retarget example without corrections](https://youtu.be/vU-ArkfKXxI)
+[IK-Retarget example of dynamic motion capture](https://youtu.be/eU7e28H5TNc)
+
 
 INSERT VIDEOS HERE
 
