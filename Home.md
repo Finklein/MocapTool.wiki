@@ -78,9 +78,6 @@ Decides how rigirious the mocap data is followed. Smoothes the whole optimizatio
 [IK-Retarget example without corrections](https://youtu.be/vU-ArkfKXxI)    
 [IK-Retarget example of dynamic motion capture](https://youtu.be/eU7e28H5TNc)    
 
-
-INSERT VIDEOS HERE
-
 ## Limitations:
 
 The bone rolls of the motion capture skeleton and the target skeleton need to match otherwise the animation will not be transfered correctly and body parts may be weirdly rotated.
