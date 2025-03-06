@@ -47,13 +47,13 @@ In the following the functions's different parts are explained.
 ![](https://github.com/Finklein/MocapTool/blob/main/img/formula_4_example.PNG)
 
 ### Mocap data and own IK-Rig angle comparison 
-![](https://github.com/Finklein/MocapTool/blob/main/img/formula_5.PNG)
-- $\zeta \in \mathbb{R}$ decides how strongly the IK Rig's angles resemble the mocap data
-- $d$ function which calculates the angles between the mocap data's and IK-rig's two rotation vectors
-- $`\vec{r}_{o,l}`$ left mocap data foot or hand bone's rotations
-- $`\vec{r}_{p,l}(\vec{x})`$ left IK foot or hand bone's rotations
-- $`\vec{r}_{o,r}`$ right mocap data foot or hand bone's rotations
-- $`\vec{r}_{p,r}(\vec{x})`$ right IK foot or hand bone's rotations
+![](https://github.com/Finklein/MocapTool/blob/main/img/formula_5.PNG)  
+- $\zeta \in \mathbb{R}$ decides how strongly the IK Rig's angles resemble the mocap data   
+- $d$ function which calculates the angles between the mocap data's and IK-rig's two rotation vectors   
+- $`\vec{r}_{o,l}`$ left mocap data foot or hand bone's rotations   
+- $`\vec{r}_{p,l}(\vec{x})`$ left IK foot or hand bone's rotations   
+- $`\vec{r}_{o,r}`$ right mocap data foot or hand bone's rotations   
+- $`\vec{r}_{p,r}(\vec{x})`$ right IK foot or hand bone's rotations   
 
 ![](https://github.com/Finklein/MocapTool/blob/main/img/formula_5_1_example.PNG)
 ![](https://github.com/Finklein/MocapTool/blob/main/img/formula_5_2_example.PNG)
