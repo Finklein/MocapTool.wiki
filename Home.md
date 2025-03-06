@@ -70,13 +70,13 @@ In the following the functions's different parts are explained.
 
 Decides how rigirious the mocap data is followed. Smoothes the whole optimization function and prevents sudden jumps in the animation from frame to frame. Also prevents the optimizer from varying too strongly if one or more axis are excempt from the calculation.
 
-[alpha usage example](https://youtu.be/IpBc7DQlOOo)
-[beta usage video](https://youtu.be/N9IohV0hOJM)
-[alpha with increasing zeta](https://youtu.be/JKNHVxT5ZcU)
-
-[FK-Retarget example dance](https://youtu.be/aykSxq4kPZ0)
-[IK-Retarget example without corrections](https://youtu.be/vU-ArkfKXxI)
-[IK-Retarget example of dynamic motion capture](https://youtu.be/eU7e28H5TNc)
+[alpha usage example](https://youtu.be/IpBc7DQlOOo)  
+[beta usage video](https://youtu.be/N9IohV0hOJM)   
+[alpha with increasing zeta](https://youtu.be/JKNHVxT5ZcU)   
+    
+[FK-Retarget example dance](https://youtu.be/aykSxq4kPZ0)    
+[IK-Retarget example without corrections](https://youtu.be/vU-ArkfKXxI)    
+[IK-Retarget example of dynamic motion capture](https://youtu.be/eU7e28H5TNc)    
 
 
 INSERT VIDEOS HERE
